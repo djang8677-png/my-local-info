@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --background: #d4af37;
+  --foreground: #1c1917;
+}
+
+body {
+  background-color: var(--background);
+  background-image: linear-gradient(
+    135deg,
+    #f5de8a 0%,
+    #e2be52 45%,
+    #d4af37 100%
+  );
+  background-attachment: fixed;
+  color: var(--foreground);
+  font-family:
+    "Pretendard",
+    "Apple SD Gothic Neo",
+    "Malgun Gothic",
+    "Noto Sans KR",
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
