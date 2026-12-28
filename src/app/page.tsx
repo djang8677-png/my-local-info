@@ -25,7 +25,7 @@ export default function Home() {
               </p>
             </div>
 
-            <nav aria-label="섹션 바로가기" className="flex gap-2">
+            <nav aria-label="섹션 바로가기" className="flex flex-wrap gap-2">
               <a
                 href="#events"
                 className="rounded-full bg-white px-4 py-2 text-sm font-medium text-orange-700 shadow-xs ring-1 ring-orange-200 transition hover:bg-orange-50"
@@ -38,6 +38,12 @@ export default function Home() {
               >
                 지원금 · 혜택 ({benefits.length})
               </a>
+              <Link
+                href="/blog"
+                className="rounded-full bg-sky-700 px-4 py-2 text-sm font-semibold text-white shadow-xs transition hover:bg-sky-800"
+              >
+                블로그
+              </Link>
             </nav>
           </div>
         </div>
@@ -76,7 +82,7 @@ export default function Home() {
             {events.map((item) => (
               <Link
                 key={item.id}
-                href={`/info/${item.id}`}
+                href="/blog"
                 className="group flex flex-col justify-between rounded-2xl border border-orange-100 bg-white p-5 shadow-xs transition hover:-translate-y-0.5 hover:border-orange-300 hover:shadow-md"
               >
                 <div>
@@ -154,7 +160,7 @@ export default function Home() {
             {benefits.map((item) => (
               <Link
                 key={item.id}
-                href={`/info/${item.id}`}
+                href="/blog"
                 className="group flex flex-col justify-between rounded-2xl border border-emerald-100 bg-white p-6 shadow-xs transition hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-md"
               >
                 <div>
